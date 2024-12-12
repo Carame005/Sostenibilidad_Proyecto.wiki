@@ -86,3 +86,54 @@ https://www.luisllamas.es/como-montar-un-servidor-web-apache-en-raspberry-pi/
 https://tecnolitas.com/blog/como-instalar-servidor-lamp-en-raspberry-pi/
 
 https://raspberrytips.es/servidor-web-raspberry-pi/
+
+# CONECTAR A PANEL
+
+Para conectar una Raspberry Pi a un panel solar, sigue estos pasos:
+
+## Componentes necesarios
+
+- Panel solar
+- Controlador de carga
+- Batería (preferiblemente de litio)
+- Convertidor de voltaje (step-up converter)
+
+## Proceso de conexión
+
+1. Conecta el panel solar al controlador de carga.
+2. Une el controlador de carga a la batería.
+3. Conecta la batería al convertidor de voltaje.
+4. Enlaza el convertidor de voltaje a la Raspberry Pi.
+
+## Consideraciones importantes
+
+### Voltaje y corriente
+- Asegúrate de que el convertidor de voltaje proporcione 5V estables a la Raspberry Pi[1].
+- Utiliza un controlador de carga TP4056 para regular la carga de la batería[3].
+
+### Capacidad de la batería
+- Elige una batería con capacidad suficiente para mantener la Raspberry Pi funcionando durante períodos sin luz solar[3].
+
+### Eficiencia energética
+- Opta por un modelo de Raspberry Pi de bajo consumo, como la Raspberry Pi Zero W, para proyectos solares[1].
+
+### Protección
+- Usa una caja resistente a la intemperie para proteger tu Raspberry Pi y los componentes electrónicos si se instala en exteriores[1].
+
+## Ventajas del sistema solar
+
+- Ahorro de costos a largo plazo
+- Portabilidad y flexibilidad de instalación
+- Respeto al medio ambiente y reducción de la huella de carbono[2]
+
+Recuerda que el rendimiento del sistema dependerá de factores como la capacidad del panel solar, la eficiencia de la batería y las condiciones climáticas. Asegúrate de dimensionar adecuadamente tu sistema para las necesidades específicas de tu proyecto Raspberry Pi.
+
+Citations:
+[1] https://blog.bricogeek.com/noticias/electronica/como-hacer-una-alimentacion-solar-para-raspberry-pi/
+[2] https://fastercapital.com/es/contenido/Energia-solar--aprovechamiento-de-la-energia-solar-para-proyectos-Raspberry-Pi.html
+[3] https://www.fororaspberry.es/viewtopic.php?t=15827
+[4] https://computerhoy.20minutos.es/noticias/tecnologia/blog-raspberry-pi-energia-solar-677149
+[5] https://www.youtube.com/watch?v=uwxNBhqTMP4
+[6] https://www.youtube.com/watch?v=w_rPTnfGrRQ
+[7] https://sancardiy.com/pc-solar-raspberry/
+[8] https://www.reddit.com/r/raspberrypipico/comments/14v1c0x/how_i_tried_to_power_a_raspberry_pi_pico_with/?tl=es-es

@@ -108,23 +108,23 @@ Para conectar una Raspberry Pi a un panel solar, sigue estos pasos:
 ## Consideraciones importantes
 
 ### Voltaje y corriente
-- Asegúrate de que el convertidor de voltaje proporcione 5V estables a la Raspberry Pi[1].
-- Utiliza un controlador de carga TP4056 para regular la carga de la batería[3].
+- Asegúrate de que el convertidor de voltaje proporcione 5V estables a la Raspberry Pi.
+- Utiliza un controlador de carga TP4056 para regular la carga de la batería.
 
 ### Capacidad de la batería
-- Elige una batería con capacidad suficiente para mantener la Raspberry Pi funcionando durante períodos sin luz solar[3].
+- Elige una batería con capacidad suficiente para mantener la Raspberry Pi funcionando durante períodos sin luz solar.
 
 ### Eficiencia energética
-- Opta por un modelo de Raspberry Pi de bajo consumo, como la Raspberry Pi Zero W, para proyectos solares[1].
+- Opta por un modelo de Raspberry Pi de bajo consumo, como la Raspberry Pi Zero W, para proyectos solares.
 
 ### Protección
-- Usa una caja resistente a la intemperie para proteger tu Raspberry Pi y los componentes electrónicos si se instala en exteriores[1].
+- Usa una caja resistente a la intemperie para proteger tu Raspberry Pi y los componentes electrónicos si se instala en exteriores.
 
-## Ventajas del sistema solar
+## Ventajas de la luz solar
 
 - Ahorro de costos a largo plazo
 - Portabilidad y flexibilidad de instalación
-- Respeto al medio ambiente y reducción de la huella de carbono[2]
+- Respeto al medio ambiente y reducción de la huella de carbono
 
 Recuerda que el rendimiento del sistema dependerá de factores como la capacidad del panel solar, la eficiencia de la batería y las condiciones climáticas. Asegúrate de dimensionar adecuadamente tu sistema para las necesidades específicas de tu proyecto Raspberry Pi.
 
